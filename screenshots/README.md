@@ -17,4 +17,3 @@ To capture after deployment:
 - `app-transactions.png`
 - `app-budgets.png`
 - `app-bill-pipeline-kanban.png`
-- `app-mobile.png` (responsive view)
