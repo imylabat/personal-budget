@@ -10,7 +10,6 @@ Named to match `docs/ai-workflow/PROMPT_LOG.md`:
 - `P-03-answers-round-2.png` — engineer's answers (orchestration, course details)
 - `P-04-plan-approved.png` — SDLC plan approval
 - `P-05-lovable-build-prompt.png` — build prompt pasted into Lovable
-- `P-06-…`, `P-07-…`, `P-08-…` — implementation, testing, documentation prompts (added as they happen)
 
 ## /app — Finished application
 To capture after deployment:
@@ -19,8 +18,3 @@ To capture after deployment:
 - `app-budgets.png`
 - `app-bill-pipeline-kanban.png`
 - `app-mobile.png` (responsive view)
-
-## /development — Intermediate steps (optional, encouraged)
-- Lovable first-pass result before Muse's corrections
-- Any bug found during testing, before/after fix
-- Vercel deployment success screen
