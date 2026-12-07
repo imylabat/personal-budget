@@ -4,7 +4,7 @@ A single-user personal budgeting web application with a kanban-style **Bill Paym
 
 **Live app:** https://budget-bills-balance-board.lovable.app
 **Repository:** https://github.com/imylabat/personal-budget
-**Deployment:** also configured for Vercel (free tier, connected to this GitHub repository)
+**Deployment:** published via Lovable (link above). This repository is also ready to import into Vercel's free tier — the author's Vercel account is connected to GitHub, and importing this repo there is the only remaining step, left as the author's option since the app is already live.
 
 ---
 
@@ -23,7 +23,7 @@ A single-user personal budgeting web application with a kanban-style **Bill Paym
 
 ## 2. Architecture Summary
 
-**As-built stack:** TanStack Start + React 19, TypeScript, Vite, Tailwind CSS v4, Vitest. Deployed from GitHub to Vercel (free tier) and published from Lovable.
+**As-built stack:** TanStack Start + React 19, TypeScript, Vite, Tailwind CSS v4, Vitest. Published from Lovable (live link above); the GitHub repository is Vercel-ready for a free-tier import.
 
 > **Honest note:** the *specified* stack was Next.js. Lovable, used for the first implementation pass, built on its own default stack instead. The deviation was caught by audit, evaluated, and deliberately accepted — the architecture below is identical either way, and re-implementing would have risked a working, tested app inside the project time budget. The full reasoning is in §4 and `docs/04-implementation.md`.
 
